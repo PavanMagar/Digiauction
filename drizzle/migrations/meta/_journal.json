@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795604461651,
+      "tag": "0000_scope_tournament_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795604551062,
+      "tag": "0001_restrict_tournament_helper_access",
+      "breakpoints": true
+    }
+  ]
+}
